@@ -63,7 +63,7 @@
 | 👥 **Followers** | `3` |
 | 🗣️ **Languages** | `5` |
 | 🔨 **Contributions** | `87` |
-| 🗓️ **Account Age** | `2.5 yrs` |
+| 🗓️ **Account Age** | `2.6 yrs` |
 | ⚡ **Active Days** | `5` |
 | 📂 **Repositories** | `25` |
 
