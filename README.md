@@ -50,7 +50,7 @@
 | 🤹 **Skill Moves** | ★★★★★ |
 | 🦶 **Weak Foot** | ★★☆☆☆ |
 | 🔋 **Work Rate** | `Low / Low` |
-| 🎯 **Style** | `CREATIVE` |
+| 🎯 **Style** | `EMERGING` |
 
 </td>
 <td width="50%" valign="top">
